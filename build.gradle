@@ -1,0 +1,24 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+
+version = '1.1.0'
+group = 'dev.octotrims'
+base { archivesName = 'octo-rig-trims' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.228'
+    runs {
+        client { client() }
+    }
+    mods {
+        octo_trims { sourceSet sourceSets.main }
+    }
+}
+
+repositories {
+    mavenCentral()
+}

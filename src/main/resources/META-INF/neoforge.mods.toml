@@ -26,7 +26,7 @@ side="BOTH"
 [[dependencies.octo_trims]]
 modId="tentaworks"
 type="required"
-versionRange="[2.0.0,)"
+versionRange="[1.0.0,)"
 ordering="AFTER"
 side="BOTH"
 
